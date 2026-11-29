@@ -14,7 +14,7 @@ int main()
         a = (x + y) / 2;
         if (a > z)
             cout << "YES" << endl;
-
+\
         else
             cout << "NO" << endl;
     }
