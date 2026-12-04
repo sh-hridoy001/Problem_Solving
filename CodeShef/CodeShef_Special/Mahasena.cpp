@@ -1,32 +1,25 @@
-// Author:- SH_Hridoy
+// author: Sazzad
 #include <bits/stdc++.h>
 using namespace std;
-
 int main()
 {
     int n;
     cin >> n;
-    vector<int> v(n);
-    int cnt_odd = 0, cnt_even = 0;
+    int arr[n];
+    int odd = 0, even = 0;
+    ;
     for (int i = 0; i < n; i++)
     {
-        cin >> v[i];
-        if (v[i] % 2 == 0)
-        {
-            cnt_even++;
-        }
+        cin >> arr[i];
+        if (arr[i] % 2 == 0)
+            even++;
         else
-        {
-            cnt_odd++;
-        }
+            odd++;
     }
-    if (cnt_even > cnt_odd)
-    {
-        cout << "READY FOR BATTLE\n";
-    }
+    if (even > odd)
+        cout << "READY FOR BATTLE";
     else
-    {
-        cout << "NOT READY\n";
-    }
+        cout << "NOT READY";
+
     return 0;
 }
