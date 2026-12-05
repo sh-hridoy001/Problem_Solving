@@ -1,6 +1,7 @@
-// Author:- SH_Hridoy
+// author: Sazzad
 #include <bits/stdc++.h>
 using namespace std;
+
 int main()
 {
     int t;
@@ -9,8 +10,9 @@ int main()
     {
         int x, y;
         cin >> x >> y;
-        int c = x * y;
-        cout << c / 100 << endl;
+        int CRED_coin = x * y;
+        cout << CRED_coin / 100 << endl;
     }
+
     return 0;
 }
