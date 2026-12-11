@@ -1,4 +1,4 @@
-// Author:- SH_Hridoy
+// author: Sazzad
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -8,10 +8,12 @@ int main()
     cin >> t;
     while (t--)
     {
-        int problem, solve;
-        cin >> problem >> solve;
-        (solve * 2 >= problem) ? cout << "YES\n" : cout << "NO\n";
+        double x, y;
+        cin >> x >> y;
+        if ((x * 50) / 100 <= y)
+            cout << "YES" << endl;
+        else
+            cout << "NO" << endl;
     }
-
     return 0;
 }

@@ -1,4 +1,4 @@
-// Author:- SH_Hridoy
+// author: Sazzad
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -8,10 +8,13 @@ int main()
     cin >> t;
     while (t--)
     {
-        float n, x;
+        int n, x;
         cin >> n >> x;
-        cout << ceil((n * x) / 4) << endl;
+        int s = n * x;
+        int p = s / 4;
+        if (s % 4 > 0)
+            p = p + 1;
+        cout << p << endl;
     }
-
     return 0;
 }
